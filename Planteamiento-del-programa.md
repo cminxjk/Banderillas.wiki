@@ -1,0 +1,3 @@
+Estamos organizando un evento especial en el que planeamos servir banderillas como aperitivo. El desafío al que nos enfrentamos es calcular la cantidad exacta de ingredientes necesarios para preparar suficientes banderillas para todos los invitados, evitando tanto el desperdicio como quedarse corto en la cantidad. ¿Cómo se planificaría y se calcularía la cantidad de ingredientes necesarios para asegurarnos de que todos los invitados puedan disfrutar de este delicioso aperitivo?
+
+¿Qué estrategias se te ocurren para resolver este desafío de planificación?
